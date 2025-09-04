@@ -1,0 +1,93 @@
+/* Main variables */
+:root {
+  --main-clr: rgb(0, 145, 255);
+  --accent-clr: rgb(222, 60, 60);
+}
+
+/* Initializatin */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.4s;
+}
+
+a {
+  color: var(--main-clr);
+}
+
+/* Styling main */
+.main {
+  width: 40%;
+  padding: 16px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0px -1px 0px 2px var(--main-clr);
+  transform: scale(0);
+  transition: 0.2s;
+}
+
+/* Styling header */
+.main .header {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.main .header h3 {
+  margin: 10px 0 -5px;
+  font-size: 1.6rem;
+  font-style: italic;
+}
+
+/* Main content */
+.main .content .popup-message {
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+/* Styling buttons */
+.main .content .buttons {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.main .content .buttons .button {
+  padding: 12px;
+  border-radius: 8px;
+  margin: 10px 0;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.main .content .buttons .button:hover {
+  transform: scale(1.1);
+}
+
+.main .content .buttons .button.accept {
+  background-color: var(--main-clr);
+  color: white;
+  font-weight: bold;
+}
+
+.main .content .buttons .button.refuse {
+  color: var(--accent-clr);
+  border: 2px solid var(--accent-clr);
+}
+
+.show {
+  transform: scale(1);
+}
